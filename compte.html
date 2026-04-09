@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Création du compte</title>
+    <link rel="stylesheet" href="doc/css/compte.css">
+</head>
+<body>
+    <a href="login.html" class="retour"><img src="doc/images/fleche.png" alt="Retour"></a>
+    <h1>Création du compte</h1>
+    <form id="form" action="Register" method="post" autocomplete="off">
+        <div class="champ">
+            <div class="champ1">
+                <h3>Entré votre nom</h3>
+                <input name="nom" type="text" placeholder="Votre nom" required>
+                <h3>Entré votre prénom</h3>
+                <input name="prenom" type="text" placeholder="Votre prenom" required>
+                <h3>Entré votre pseudo</h3>
+                <input name="pseudo" type="text" placeholder="Votre pseudo"  value="" required>
+            </div>
+            <div class="champ2">
+                <input type="submit" value="Valider" class="Valider">
+            </div>
+            <div class="champ3">
+                <h3>Entré votre adresse mail</h3>
+                <input name="mail" type="email" placeholder="Votre adresse mail" required>
+                <h3>Entré votre date de naissance</h3>
+                <input name="datnaiss" type="date" placeholder="Votre date de naissance" required>
+                <h3>Entrez votre mot de passe</h3>
+                <input name="mdp" type="password" placeholder="Votre mot de passe" required>
+            </div>
+        </div>
+    </form>
+
+    <script>
+        // Vider les champs du formulaire à chaque actualisation de la page
+        window.onload = function() {
+            document.getElementById("form").reset();
+        };
+    </script>
+</body>
+</html>

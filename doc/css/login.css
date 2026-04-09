@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:  "DejaVu Sans", serif;
+    transition-property: box-shadow, transform;
+    transition-duration: 350ms;
+    transition-timing-function: ease;
+  
+    box-shadow: 0px 2px 4px 0px gba(0, 0, 0, 0.8);
+}
+
+body, html{
+    background-color: rgb(56, 62, 82);
+    color: white;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100svh;
+    background-image: url("../images/fond_ecran_connexion.jpg");
+    background-attachment: fixed;
+    overflow: hidden;
+}
+
+h1{
+    text-align: center;
+    margin-top: 6%;
+    margin-bottom: 2%;
+}
+
+h3{
+    font-size: medium;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(37, 36, 36);
+    border-radius: 15px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 1%;
+    width: 50%;
+    padding: 2%;
+    font-size: 20px;
+    border: solid black 1px;
+}
+
+input::placeholder{
+    color: rgb(20, 20, 20);
+    font-size: small;
+}
+
+input[type="text"], input[type="password"]{
+    font-size: small; 
+    border: none; 
+    padding: 1.5%;
+
+    outline: none;
+}
+
+input{
+    margin-bottom: 2%;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    width: 100%;
+    font-size: 20px;
+    border: solid black 1px;
+}
+
+.Valider{
+    color: white;
+    background-color: rgb(37, 175, 78);
+    border: solid black 1px;
+    border-radius: 15px;
+    margin-top: 3%;
+    width: 30%;
+    padding: 2%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+
+}
+
+.Valider:hover{
+    transform: scale(1.2);
+    box-shadow: 0px 8px 10px 1px rgba(0, 0, 0, 0.8);
+    transform: translateY(-8px);
+    background-color: rgb(83, 187, 114);
+    cursor: pointer;
+}
+
+a{
+    text-decoration: none;
+    color: rgb(26, 164, 206);
+    gap: 10%;
+    padding: auto;
+    margin: auto;
+}
+
+a:hover{
+    color: white;
+}

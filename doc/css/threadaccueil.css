@@ -1,0 +1,232 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:  "DejaVu Sans", serif;
+}
+
+body, html{
+    background: rgb(21,19,20);
+    background: linear-gradient(168deg, rgba(21,19,20,1) 0%, rgba(37,36,37,1) 50%, rgba(101,99,101,1) 100%);   
+    color: white;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100svh;
+    background-attachment: fixed;
+    overflow: hidden;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    padding: 5px;
+    display: inline-block; 
+    transition: 0.5s ease-in-out; 
+}
+
+nav a{
+    background-color: white;
+    color: rgb(0, 0, 0);
+}
+
+nav a:hover {
+    transform: scale(1.2);
+    background: rgba(11, 87, 11, 0.6);
+    color: white;
+    cursor: pointer;
+
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(21,19,20);
+    border: solid black 1px;
+    border-bottom-right-radius: 30px;
+    padding: 2%;
+}
+
+.choixThread{
+    margin-left: 5%;
+}
+
+section{
+    height: 100%;
+    width: 10%;
+    position: fixed;
+    border-bottom-right-radius: 30px;
+    background-color:  rgb(21,19,20);
+    border: solid black 1px;
+    overflow-y: auto;
+}
+
+section > h4{
+    margin: 1%;
+}
+
+li{
+    margin-top: 5%;
+    margin-bottom: 5%;
+}
+
+.sidetread a{
+    font-size: 15px;
+}
+
+.sidetread ul {
+    align-items: center;
+    margin-left: 2%;
+    margin-right: 2%;
+    margin-top: 10%;
+    list-style-type: disc; 
+    padding-left: 20px;  
+    border-radius: 15px;
+    border: solid black 1px;
+    background-color: #0000004d;
+}
+
+.sidetread h4 {
+    display: inline;
+    margin-left: 1px; 
+}
+
+.sidetread ul:hover {
+    background-color:  rgb(65, 63, 64);
+    cursor: pointer;
+}
+
+#menu{
+    margin-top: 0;
+    padding-top: 0;
+    margin-left: 10%;
+}
+
+.main {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 1fr;
+    grid-column-gap: 0px;
+    grid-row-gap: 0px;
+    max-height: 80vh; 
+    overflow-y: auto; 
+    scrollbar-width: thin; 
+    scrollbar-color: rgba(11, 87, 11, 0.6) #2c2c2c; 
+}
+
+    
+.threadCol1 { 
+    grid-area: 1 / 1 / 2 / 2; 
+}
+
+.threadCol2 { 
+    grid-area: 1 / 2 / 2 / 3; 
+} 
+
+.thread {
+    background-image: url("../images/fond_ecran_connexion.jpg");
+    background-color: #0000004d;
+    padding: 2%;
+    text-align: justify;
+    border-radius: 15px;
+    border: solid black 1px;
+    display: flex;
+    flex-direction: column; 
+    height: auto;
+    width: auto;
+    margin: 10%;
+    padding: 5px;
+    transition-property: box-shadow, transform;
+    transition-duration: 350ms;
+    transition-timing-function: ease;
+    box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.8);
+}
+
+.thread:hover{
+    transform: scale(1.2);
+    box-shadow: 0px 8px 10px 1px rgba(0, 0, 0, 0.8);
+    transform: translateY(-8px);
+    cursor: pointer;
+
+}
+
+.thread_header {
+    margin-bottom: 5%;
+    font-size: 1.5rem;
+}
+
+.thread_description {
+    background-color: rgba(31, 29, 29, 0.9);
+    width: 100%;
+    position: relative;
+    text-align: left;
+    border-radius: 10px;
+    border: solid black 1px;
+    flex-grow: 1;
+    padding: 10px;
+}
+
+#threadPrive{
+    margin-left: 200px;
+    margin-right: 150px;
+}
+
+#linkchat{
+    background: none;
+    color: white;
+    border: none;
+    font-weight: bold;
+}
+
+#explorer{
+    color: white;
+    background-color: rgb(37, 175, 78);
+    border: solid black 1px;
+    border-radius: 15px;
+    margin-top: 3%;
+    padding: 3%;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    background-color: #0000004d;
+    border-radius: 15px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 1%;
+    width: 50%;
+    padding: 2%;
+    font-size: 20px;
+    border: solid black 1px;
+    margin-top: 2%;
+    text-align: center;
+}
+
+input{
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 1%;
+    width: 100%;
+    font-size: 20px;
+    border: solid black 1px;
+    margin: 2%;
+}
+
+#explorer:hover{
+    transform: scale(1.2);
+    box-shadow: 0px 8px 10px 1px rgba(0, 0, 0, 0.8);
+    transform: translateY(-8px);
+    background-color: rgb(83, 187, 114);
+    cursor: pointer;
+
+}
+
+#check{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-right: 85%;
+}
